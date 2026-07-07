@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+      #solar {
+        height: 100vh;
+        width: 100vw;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url("https://images.unsplash.com/photo-1538370965046-79c0d6907d47?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Z2FsYXh5JTIwd2FsbHBhcGVyfGVufDB8fDB8fHww");
+        background-size: cover;
+        overflow: hidden;
+      }
+
+      #sun {
+        height: 7vmin;
+        width: 7vmin;
+        border-radius: 50%;
+        background-image: url("https://static.vecteezy.com/system/resources/thumbnails/049/731/430/small_2x/the-sun-s-fiery-surface-a-celestial-ball-of-plasma-with-a-transparent-background-png.png");
+        background-size: contain;
+      }
+
+      #circle1 {
+        height: 12vmin;
+        width: 12vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 5s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+
+      @keyframes rotate {
+        from {
+          transform: translate(-50%, -50%) rotate(0deg);
+        }
+        to {
+          transform: translate(-50%, -50%) rotate(360deg);
+        }
+      }
+      #mercury {
+        height: 3.5vmin;
+        width: 3.5vmin;
+        background-color: grey;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        border: 2px solid white;
+        transform: translate(-50%, -50%);
+      }
+      #circle2 {
+        height: 20vmin;
+        width: 20vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 8s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+      #venus {
+        height: 4.5vmin;
+        width: 4.5vmin;
+        background-color: wheat;
+        border-radius: 50%;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        border: 2px solid white;
+        transform: translate(-50%, -50%);
+      }
+      #circle3 {
+        height: 28vmin;
+        width: 28vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 11s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+      #earth {
+        height: 5.5vmin;
+        width: 5.5vmin;
+        background-color: blue;
+        border-radius: 100%;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        border: 2px solid white;
+        transform: translate(-50%, -50%);
+      }
+      #circle4 {
+        height: 36vmin;
+        width: 36vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 14s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+
+      #mars {
+        height: 4vmin;
+        width: 4vmin;
+        background-color: orangered;
+        border-radius: 50%;
+        border: 2px solid white;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      #circle5 {
+        height: 45vmin;
+        width: 45vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 20s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+
+      #jupiter {
+        height: 8vmin;
+        width: 8vmin;
+        background-color: peru;
+        border-radius: 50%;
+        border: 2px solid white;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      #circle6 {
+        height: 54vmin;
+        width: 54vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 27s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+
+      #saturn {
+        height: 7vmin;
+        width: 7vmin;
+        background-color: khaki;
+        border-radius: 50%;
+        border: 2px solid white;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+      #circle7 {
+        height: 63vmin;
+        width: 63vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 34s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+
+      #uranus {
+        height: 6vmin;
+        width: 6vmin;
+        background-color: paleturquoise;
+        border-radius: 50%;
+        border: 2px solid white;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      #circle8 {
+        height: 72vmin;
+        width: 72vmin;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        position: absolute;
+        animation: rotate 41s linear 0s infinite normal;
+        border-radius: 50%;
+        border: 2px solid white;
+      }
+
+      #neptune {
+        height: 5.8vmin;
+        width: 5.8vmin;
+        background-color: royalblue;
+        border-radius: 50%;
+        border: 2px solid white;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="solar">
+      <div id="sun"></div>
+      <div id="circle1">
+        <div id="mercury"></div>
+      </div>
+      <div id="circle2">
+        <div id="venus"></div>
+      </div>
+      <div id="circle3">
+        <div id="earth"></div>
+      </div>
+      <div id="circle4">
+        <div id="mars"></div>
+      </div>
+      <div id="circle5">
+        <div id="jupiter"></div>
+      </div>
+      <div id="circle6">
+        <div id="saturn"></div>
+      </div>
+      <div id="circle7">
+        <div id="uranus"></div>
+      </div>
+      <div id="circle8">
+        <div id="neptune"></div>
+      </div>
+    </div>
+  </body>
+</html>
